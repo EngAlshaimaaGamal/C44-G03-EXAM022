@@ -7,4 +7,14 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="ExamC#,OOP\ExamC#,OOP.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ExamC#,OOP\bin\Release\net8.0\" />
+    <Folder Include="ExamC#,OOP\obj\Release\net8.0\refint\" />
+    <Folder Include="ExamC#,OOP\obj\Release\net8.0\ref\" />
+  </ItemGroup>
+
 </Project>
